@@ -1,7 +1,7 @@
 # Syren Harbour Bar & Restaurant
 
 Static website (GitHub Pages) for Syren Harbour Bar & Restaurant, 71 Water St, Woods Hole, MA 02543.
-Live: https://platinum00001.github.io/syrenharbour.com/
+Live: https://syrenharbour.com/
 
 ## Things to fill in
 - **Hours**: published in `#visit`, the footer, `js/kb.json`, and JSON-LD. Update all four if they change.
