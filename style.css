@@ -250,3 +250,24 @@ section{padding:84px 0}
 .hrs a{color:var(--teal);font-weight:700}
 .btn:focus-visible,.cgrid a:focus-visible,nav a:focus-visible{outline:3px solid #f0c36b;outline-offset:3px}
 @media (max-width:760px){.btns.left{justify-content:center}.visit .addr,.visit .eyebrow,.visit h2{text-align:center}.addr-note,.hrs,.hrs-h{text-align:center}}
+
+/* menu toc, hours list, two-column short cards */
+.menu-toc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 8px}
+.menu-toc a{font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(79,143,138,.4);padding:8px 12px;border-radius:30px;color:var(--teal);background:#fff}
+.menu-toc a:hover{background:rgba(79,143,138,.12)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-items:start}
+.menu-grid .card{margin-top:28px}
+.menu-grid .card-span{grid-column:1/-1}
+.hours-list{list-style:none;padding:0;margin:8px 0 16px;max-width:420px}
+.hours-list li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px dotted rgba(79,143,138,.3);font-size:16px}
+.hours-list .d{font-weight:700;color:var(--slate)}
+.hours-list .closed{color:#6f7d89;font-style:italic}
+.foot .hours-line{margin:0 0 8px;font-size:14.5px;color:#c9b994}
+@media (max-width:760px){
+ .menu-grid{grid-template-columns:1fr}
+ .hours-list{margin-left:auto;margin-right:auto}
+}
+
+/* keep last lines clear of the Ask Syren button */
+section,footer{scroll-margin-bottom:88px}
+.visit .hrs,.foot{padding-bottom:8px}
