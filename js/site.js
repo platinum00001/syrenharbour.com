@@ -1,5 +1,8 @@
 /* Syren Harbour site interactions: nav, scroll reveal, feature video sound, gallery carousel */
 (function () {
+  // Set to the public SpotOn online-ordering URL once James has one (none found publicly as of Dec 2026).
+  var ORDER_URL = '';
+  if (ORDER_URL) document.querySelectorAll('.order-online').forEach(function (a) { a.href = ORDER_URL; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false; });
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var nt = document.getElementById('nt');
   document.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { if (nt) nt.checked = false; }); });

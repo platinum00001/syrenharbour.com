@@ -238,3 +238,15 @@ section{padding:84px 0}
  .ask{right:14px;bottom:14px}.ask-fab-label{display:none}.ask-fab{padding:5px}
  .ask-panel{bottom:76px}
 }
+
+/* additions: hours, order-online hook, visit actions */
+[hidden]{display:none!important}
+.btns.left{justify-content:flex-start;margin-top:22px}
+.btn.ghost-dark{background:transparent;border-color:var(--teal);color:var(--teal)}
+.btn.ghost-dark:hover{background:rgba(79,143,138,.12)}
+.addr-note{font-size:15px;color:#51606d;margin:-8px 0 18px}
+.hrs-h{font-family:'Cormorant Garamond',serif;font-size:24px;margin:8px 0 4px}
+.hrs{margin:0;color:#3d4c59}
+.hrs a{color:var(--teal);font-weight:700}
+.btn:focus-visible,.cgrid a:focus-visible,nav a:focus-visible{outline:3px solid #f0c36b;outline-offset:3px}
+@media (max-width:760px){.btns.left{justify-content:center}.visit .addr,.visit .eyebrow,.visit h2{text-align:center}.addr-note,.hrs,.hrs-h{text-align:center}}
