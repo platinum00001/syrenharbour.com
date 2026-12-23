@@ -664,6 +664,31 @@
    }
   },
   {
+   "id": "order-online",
+   "title": "Order online",
+   "keywords": [
+    "order online",
+    "online ordering",
+    "ordering",
+    "takeout",
+    "take out",
+    "delivery",
+    "deliver",
+    "order food",
+    "pickup",
+    "pick up",
+    "do you deliver",
+    "to go"
+   ],
+   "answer": "Online ordering is coming soon. You can browse our menu on the site or call 508-801-5444 with questions. Our hours are Wednesday through Sunday, 11am to 8pm, closed Monday and Tuesday.",
+   "video": "",
+   "captions": "",
+   "link": {
+    "href": "#order-online",
+    "label": "See Order Online"
+   }
+  },
+  {
    "id": "thanks",
    "title": "Thanks",
    "keywords": [
