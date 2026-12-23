@@ -57,7 +57,7 @@
     "bites",
     "bite"
    ],
-   "answer": "Chicken Bites ($14, choice of sauce) are on both our Starters menu and our Wings & Pizza menu. Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
+   "answer": "Chicken Bites ($14, choice of sauce) are on both our Starters menu and our Wings & Pizza menu. Available sauces: Chipotle Ranch, Ketchup, Blue Cheese, Tartare, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, Tamarind, Jerk Maple, Buffalo, Avo Crema.",
    "video": "",
    "captions": ""
   },
@@ -71,6 +71,20 @@
     "soups"
    ],
    "answer": "Jerk Chicken Soup is on our Starters menu ($12). Slow-simmered broth with scallions, onions, carrots, yuca, cabbage, and potatoes.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-yucca-rellena",
+   "title": "Yucca Rellena",
+   "keywords": [
+    "yucca",
+    "yuca",
+    "rellena",
+    "cassava",
+    "stuffed"
+   ],
+   "answer": "Yucca Rellena is on our Starters menu ($14). Pork & Beef stuffed cassava.",
    "video": "",
    "captions": ""
   },
@@ -160,19 +174,7 @@
     "wings",
     "wing"
    ],
-   "answer": "Chicken Wings are on our Wings & Pizza menu ($14), choice of sauce. Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-chicken-tenders",
-   "title": "Chicken Tenders",
-   "keywords": [
-    "chicken",
-    "tenders",
-    "tender"
-   ],
-   "answer": "Chicken Tenders are on our Wings & Pizza menu ($20). Served with fries.",
+   "answer": "Chicken Wings are on our Wings & Pizza menu ($14), choice of sauce. Available sauces: Chipotle Ranch, Ketchup, Blue Cheese, Tartare, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, Tamarind, Jerk Maple, Buffalo, Avo Crema.",
    "video": "",
    "captions": ""
   },
@@ -184,7 +186,7 @@
     "sauces",
     "dipping"
    ],
-   "answer": "Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
+   "answer": "Available sauces: Chipotle Ranch, Ketchup, Blue Cheese, Tartare, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, Tamarind, Jerk Maple, Buffalo, Avo Crema.",
    "video": "",
    "captions": ""
   },
@@ -199,7 +201,7 @@
     "toppings",
     "topping"
    ],
-   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1 or $2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
+   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1–$2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
    "video": "",
    "captions": ""
   },
@@ -293,7 +295,7 @@
     "heat",
     "hot"
    ],
-   "answer": "Jerk is Jamaica’s famous way of seasoning and cooking: meat is marinated in a paste of allspice (pimento), Scotch bonnet pepper, scallion, thyme and garlic, then traditionally cooked low and smoky over pimento wood. On our menu you’ll find Jerk Chicken Soup ($12, Starters), plus Sweet Jerk, Red Pepper Jerk, Jerk Maple and House Red Pepper Dust among our sauces, and Jerk Chicken as a pizza meat topping.",
+   "answer": "Jerk is Jamaica’s famous way of seasoning and cooking: meat is marinated in a paste of allspice (pimento), Scotch bonnet pepper, scallion, thyme and garlic, then traditionally cooked low and smoky over pimento wood. On our menu you’ll find Jerk Chicken Soup ($12, Starters), plus Sweet Jerk, Red Pepper Jerk, and Jerk Maple among our sauces, and Jerk Chicken as a pizza meat topping.",
    "video": "",
    "captions": ""
   },
@@ -393,7 +395,7 @@
     "garlic sauce",
     "sour orange"
    ],
-   "answer": "Mojo criollo is a bright Caribbean marinade of citrus, garlic and herbs. Mojo Criollo Shrimp isn’t on our current menu.",
+   "answer": "Mojo criollo is a bright Caribbean marinade of citrus, garlic and herbs.",
    "video": "",
    "captions": ""
   },
@@ -403,10 +405,9 @@
    "keywords": [
     "pernil",
     "pork",
-    "porchetta",
     "roast pork"
    ],
-   "answer": "Pernil is slow-roasted, garlicky pork shoulder, a centerpiece of Dominican and Puerto Rican celebrations. Pernil isn’t on our current menu.",
+   "answer": "Pernil is slow-roasted, garlicky pork shoulder, a centerpiece of Dominican and Puerto Rican celebrations.",
    "video": "",
    "captions": ""
   },
@@ -506,7 +507,7 @@
     "tamarind",
     "tamarindo"
    ],
-   "answer": "Tamarind is a tangy-sweet tropical pod used across the Caribbean. Tamarind Sauce is one of our available sauces.",
+   "answer": "Tamarind is a tangy-sweet tropical pod used across the Caribbean. Tamarind is one of our available sauces.",
    "video": "",
    "captions": ""
   },
@@ -615,7 +616,7 @@
     "pepperoni",
     "cheese pizza"
    ],
-   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1 or $2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
+   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1–$2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
    "video": "",
    "captions": ""
   },
@@ -722,7 +723,7 @@
     "prices",
     "cost"
    ],
-   "answer": "Our menu has starters, salads, sandwiches, wings & pizza, entrées and sides. Starters: Popcorn Shrimp ($15), Coconut Shrimp ($15), Chicken Bites ($14) and Jerk Chicken Soup ($12). Salads: Mixed Green Salad ($12) and Salmon Salad ($22). Sandwiches: Hamburger ($20), Cheeseburger ($21), Chicken Parm Sandwich ($22) and Po' Boy ($22). Wings & Pizza: Chicken Wings ($14), Chicken Bites ($14), Chicken Tenders ($20), and pizza (7\" $10, 14\" $18, slices $5). Entrées: Aji Dulce Shrimp ($25), Lobster Ravioli ($25) and Faroe Island Salmon ($32). Sides: French Fries ($5), Baked Potato ($7) and Broccoli ($7). Scroll up to the Menu section for every item and description.",
+   "answer": "Our menu has starters, salads, sandwiches, wings & pizza, entrées and sides. Starters: Popcorn Shrimp ($15), Coconut Shrimp ($15), Chicken Bites ($14), Jerk Chicken Soup ($12) and Yucca Rellena ($14). Salads: Mixed Green Salad ($12) and Salmon Salad ($22). Sandwiches: Hamburger ($20), Cheeseburger ($21), Chicken Parm Sandwich ($22) and Po' Boy ($22). Wings & Pizza: Chicken Wings ($14), Chicken Bites ($14) and pizza (7\" $10, 14\" $18, slices $5). Entrées: Aji Dulce Shrimp ($25), Lobster Ravioli ($25) and Faroe Island Salmon ($32). Sides: French Fries ($5), Baked Potato ($7) and Broccoli ($7). Scroll up to the Menu section for every item and description. Available sauces: Chipotle Ranch, Ketchup, Blue Cheese, Tartare, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, Tamarind, Jerk Maple, Buffalo, Avo Crema. Toppings $1–$2. Entrées come with potato & broccoli (except ravioli).",
    "video": "",
    "captions": "",
    "link": {
