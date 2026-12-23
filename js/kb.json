@@ -28,311 +28,219 @@
    "captions": ""
   },
   {
-   "id": "item-syren-harbour-hat",
-   "title": "Syren Harbour Hat",
-   "keywords": [
-    "syren",
-    "harbour",
-    "hat"
-   ],
-   "answer": "Syren Harbour Hat is on our Merch menu ($40).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-coffee",
-   "title": "Coffee",
-   "keywords": [
-    "coffee"
-   ],
-   "answer": "Coffee is on our Beverages menu ($5).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-chicken-milanesa",
-   "title": "Chicken Milanesa",
-   "keywords": [
-    "chicken",
-    "milanesa"
-   ],
-   "answer": "Chicken Milanesa is on our Specials menu ($23).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-jerk-chicken-dinner",
-   "title": "Jerk Chicken Dinner",
-   "keywords": [
-    "jerk",
-    "chicken",
-    "dinner"
-   ],
-   "answer": "Jerk Chicken Dinner is on our Specials menu ($24).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-mojo-criollo-shrimp",
-   "title": "Mojo Criollo Shrimp",
-   "keywords": [
-    "mojo",
-    "criollo",
-    "shrimp"
-   ],
-   "answer": "Mojo Criollo Shrimp is on our Specials menu ($28).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-porchetta-pernil",
-   "title": "Porchetta Pernil",
-   "keywords": [
-    "porchetta",
-    "pernil"
-   ],
-   "answer": "Porchetta Pernil is on our Specials menu ($30).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-shrimp-milanesa",
-   "title": "Shrimp Milanesa",
-   "keywords": [
-    "shrimp",
-    "milanesa"
-   ],
-   "answer": "Shrimp Milanesa is on our Specials menu ($28).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-beef-empanadas",
-   "title": "Beef Empanadas",
-   "keywords": [
-    "beef",
-    "empanadas",
-    "empanada"
-   ],
-   "answer": "Beef Empanadas is on our Starters menu ($12).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-chicken-empanadas",
-   "title": "Chicken Empanadas",
-   "keywords": [
-    "chicken",
-    "empanadas",
-    "empanada"
-   ],
-   "answer": "Chicken Empanadas is on our Starters menu ($12). Options: Salsa Choice: Salsa Rosa, Cilantro Lime.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-jerk-chicken-egg-rolls",
-   "title": "Jerk Chicken Egg Rolls",
-   "keywords": [
-    "jerk",
-    "chicken",
-    "egg",
-    "rolls"
-   ],
-   "answer": "Jerk Chicken Egg Rolls is on our Starters menu ($14).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-popcorn-chicken",
-   "title": "Popcorn Chicken",
-   "keywords": [
-    "popcorn",
-    "chicken"
-   ],
-   "answer": "Popcorn Chicken is on our Starters menu ($12).",
-   "video": "",
-   "captions": ""
-  },
-  {
    "id": "item-popcorn-shrimp",
    "title": "Popcorn Shrimp",
    "keywords": [
     "popcorn",
     "shrimp"
    ],
-   "answer": "Popcorn Shrimp is on our Starters menu ($15).",
+   "answer": "Popcorn Shrimp is on our Starters menu ($15). Crispy popcorn shrimp.",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-tenders",
-   "title": "Tenders",
+   "id": "item-coconut-shrimp",
+   "title": "Coconut Shrimp",
    "keywords": [
-    "tenders"
+    "coconut",
+    "shrimp"
    ],
-   "answer": "Tenders is on our Starters menu ($15).",
+   "answer": "Coconut Shrimp is on our Starters menu ($15). Crispy coconut shrimp in a breadcrumb coating.",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-wings-6pc",
-   "title": "Wings 6pc",
+   "id": "item-chicken-bites",
+   "title": "Chicken Bites",
    "keywords": [
-    "wings",
-    "6pc",
-    "wing"
-   ],
-   "answer": "Wings 6pc is on our Starters menu ($15). Options: Wings Sauce Choice: Buffalo, BBQ, Jerk, Garlic Parm, Plain; French Fries Add: Add French Fries (+$3).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-wings-12pc",
-   "title": "Wings 12pc",
-   "keywords": [
-    "wings",
-    "12pc",
-    "wing"
-   ],
-   "answer": "Wings 12pc is on our Starters menu ($24). Options: Wings Sauce Choice: Buffalo, BBQ, Jerk, Garlic Parm, Plain; French Fries Add: Add French Fries (+$3).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-cheese-sticks",
-   "title": "Cheese Sticks",
-   "keywords": [
-    "cheese",
-    "sticks"
-   ],
-   "answer": "Cheese Sticks is on our Appetizers menu ($10).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-clam-chowder-cup",
-   "title": "Clam Chowder Cup",
-   "keywords": [
-    "clam",
-    "chowder",
-    "cup",
-    "soup"
-   ],
-   "answer": "Clam Chowder Cup is on our Soup menu ($8).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-clam-chowder-bowl",
-   "title": "Clam Chowder Bowl",
-   "keywords": [
-    "clam",
-    "chowder",
-    "bowl",
-    "soup"
-   ],
-   "answer": "Clam Chowder Bowl is on our Soup menu ($11).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-scallion-crouton-salad",
-   "title": "Scallion Crouton Salad",
-   "keywords": [
-    "scallion",
-    "crouton",
-    "salad"
-   ],
-   "answer": "Scallion Crouton Salad is on our Salad menu ($14.50). Options: Protein Add On: Grilled Chicken (+$6), Jerk Chicken (+$6), Shrimp (+$8).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-fried-chicken-sandwich",
-   "title": "Fried Chicken Sandwich",
-   "keywords": [
-    "fried",
     "chicken",
-    "sandwich"
+    "bites",
+    "bite"
    ],
-   "answer": "Fried Chicken Sandwich is on our Sandwiches menu ($20). Options: Sandwiches Add Ons: Add Cheese (+$1), Add Bacon (+$2), Add Avocado (+$2), Add Fried Egg (+$2).",
+   "answer": "Chicken Bites ($14, choice of sauce) are on both our Starters menu and our Wings & Pizza menu. Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-grilled-chicken-club",
-   "title": "Grilled Chicken Club",
-   "keywords": [
-    "grilled",
-    "chicken",
-    "club"
-   ],
-   "answer": "Grilled Chicken Club is on our Sandwiches menu ($19). Options: Sandwiches Add Ons: Add Cheese (+$1), Add Bacon (+$2), Add Avocado (+$2), Add Fried Egg (+$2).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-steak-burger",
-   "title": "Steak Burger",
-   "keywords": [
-    "steak",
-    "burger",
-    "hamburger"
-   ],
-   "answer": "Steak Burger is on our Sandwiches menu ($20). Options: Sandwiches Add Ons: Add Cheese (+$1), Add Bacon (+$2), Add Avocado (+$2), Add Fried Egg (+$2).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-grilled-chicken-cesar-wrap",
-   "title": "Grilled Chicken Cesar Wrap",
-   "keywords": [
-    "grilled",
-    "chicken",
-    "cesar",
-    "wrap",
-    "caesar"
-   ],
-   "answer": "Grilled Chicken Cesar Wrap is on our Wraps menu ($15). Options: French Fries Add: Add French Fries (+$3).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-jerk-chicken-cesar-wrap",
-   "title": "Jerk Chicken Cesar Wrap",
+   "id": "item-jerk-chicken-soup",
+   "title": "Jerk Chicken Soup",
    "keywords": [
     "jerk",
     "chicken",
-    "cesar",
-    "wrap",
-    "caesar"
+    "soup",
+    "soups"
    ],
-   "answer": "Jerk Chicken Cesar Wrap is on our Wraps menu ($15). Options: French Fries Add: Add French Fries (+$3).",
+   "answer": "Jerk Chicken Soup is on our Starters menu ($12). Slow-simmered broth with scallions, onions, carrots, yuca, cabbage, and potatoes.",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-shrimp-cesar-wrap",
-   "title": "Shrimp Cesar Wrap",
+   "id": "item-mixed-green-salad",
+   "title": "Mixed Green Salad",
    "keywords": [
+    "mixed",
+    "green",
+    "greens",
+    "salad",
+    "salads"
+   ],
+   "answer": "Mixed Green Salad is on our Salads menu ($12). Mixed greens with cucumbers, tomatoes, and red onions. Add grilled salmon +$10.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-salmon-salad",
+   "title": "Salmon Salad",
+   "keywords": [
+    "salmon",
+    "salad",
+    "salads"
+   ],
+   "answer": "Salmon Salad is on our Salads menu ($22). Mixed greens with cucumbers, tomatoes, and red onions, topped with salmon.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-hamburger",
+   "title": "Hamburger",
+   "keywords": [
+    "hamburger",
+    "burger",
+    "burgers"
+   ],
+   "answer": "Hamburger is on our Sandwiches menu ($20). Half-pound burger with caramelized onions on a brioche bun, served with fries.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-cheeseburger",
+   "title": "Cheeseburger",
+   "keywords": [
+    "cheeseburger",
+    "burger",
+    "burgers",
+    "cheese"
+   ],
+   "answer": "Cheeseburger is on our Sandwiches menu ($21). Half-pound cheeseburger with caramelized onions on a brioche bun, served with fries.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-chicken-parm-sandwich",
+   "title": "Chicken Parm Sandwich",
+   "keywords": [
+    "chicken",
+    "parm",
+    "parmesan",
+    "sandwich",
+    "sandwiches"
+   ],
+   "answer": "Chicken Parm Sandwich is on our Sandwiches menu ($22). Crispy chicken parmesan with melted cheese and marinara on a roll, served with fries.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-po-boy",
+   "title": "Po' Boy",
+   "keywords": [
+    "po boy",
+    "poboy",
+    "po",
+    "boy"
+   ],
+   "answer": "Po' Boy is on our Sandwiches menu ($22). Served with fries, cabbage slaw & banana pepper relish.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-chicken-wings",
+   "title": "Chicken Wings",
+   "keywords": [
+    "chicken",
+    "wings",
+    "wing"
+   ],
+   "answer": "Chicken Wings are on our Wings & Pizza menu ($14), choice of sauce. Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-chicken-tenders",
+   "title": "Chicken Tenders",
+   "keywords": [
+    "chicken",
+    "tenders",
+    "tender"
+   ],
+   "answer": "Chicken Tenders are on our Wings & Pizza menu ($20). Served with fries.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-sauces",
+   "title": "Sauces",
+   "keywords": [
+    "sauce",
+    "sauces",
+    "dipping"
+   ],
+   "answer": "Available sauces: Chipotle Ranch, Ketchup Blue Cheese, Tartare Cheese, Scallion Aioli, Sweet Jerk, Scotch Bonnet Honey, Red Pepper Jerk, House Red Pepper Dust, Tamarind Sauce, Jerk Maple, Buffalo, Avo Crema.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-pizza",
+   "title": "Pizza",
+   "keywords": [
+    "pizza",
+    "pizzas",
+    "slice",
+    "slices",
+    "toppings",
+    "topping"
+   ],
+   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1 or $2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-aji-dulce-shrimp",
+   "title": "Aji Dulce Shrimp",
+   "keywords": [
+    "aji",
+    "dulce",
     "shrimp",
-    "cesar",
-    "wrap",
-    "caesar"
+    "jumbo"
    ],
-   "answer": "Shrimp Cesar Wrap is on our Wraps menu ($19). Options: French Fries Add: Add French Fries (+$3).",
+   "answer": "Aji Dulce Shrimp is on our Entrées menu ($25). Jumbo shrimp prepared island-style.",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-brussels-sprouts",
-   "title": "Brussels Sprouts",
+   "id": "item-lobster-ravioli",
+   "title": "Lobster Ravioli",
    "keywords": [
-    "brussels",
-    "sprouts"
+    "lobster",
+    "ravioli",
+    "pasta",
+    "bisque"
    ],
-   "answer": "Brussels Sprouts is on our Sides menu ($10).",
+   "answer": "Lobster Ravioli is on our Entrées menu ($25). Topped with baby shrimp. Served in a creamy bisque.",
+   "video": "",
+   "captions": ""
+  },
+  {
+   "id": "item-faroe-island-salmon",
+   "title": "Faroe Island Salmon",
+   "keywords": [
+    "faroe",
+    "island",
+    "salmon",
+    "maple",
+    "mustard",
+    "glaze"
+   ],
+   "answer": "Faroe Island Salmon is on our Entrées menu ($32). Vermont maple mustard glaze.",
    "video": "",
    "captions": ""
   },
@@ -341,218 +249,31 @@
    "title": "French Fries",
    "keywords": [
     "french",
-    "fries"
+    "fries",
+    "fry"
    ],
-   "answer": "French Fries is on our Sides menu ($5).",
+   "answer": "French Fries are on our Sides menu ($5).",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-green-beans",
-   "title": "Green Beans",
+   "id": "item-baked-potato",
+   "title": "Baked Potato",
    "keywords": [
-    "green",
-    "beans"
+    "baked",
+    "potato"
    ],
-   "answer": "Green Beans is on our Sides menu ($7).",
+   "answer": "Baked Potato is on our Sides menu ($7).",
    "video": "",
    "captions": ""
   },
   {
-   "id": "item-rice-n-peas",
-   "title": "Rice N Peas",
+   "id": "item-broccoli",
+   "title": "Broccoli",
    "keywords": [
-    "rice",
-    "peas"
+    "broccoli"
    ],
-   "answer": "Rice N Peas is on our Sides menu ($5).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-steamed-cabbage",
-   "title": "Steamed Cabbage",
-   "keywords": [
-    "steamed",
-    "cabbage"
-   ],
-   "answer": "Steamed Cabbage is on our Sides menu ($5).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-sweet-plantain",
-   "title": "Sweet Plantain",
-   "keywords": [
-    "sweet",
-    "plantain"
-   ],
-   "answer": "Sweet Plantain is on our Sides menu ($7).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-yellow-rice",
-   "title": "Yellow Rice",
-   "keywords": [
-    "yellow",
-    "rice"
-   ],
-   "answer": "Yellow Rice is on our Sides menu ($5).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-yucca-fries",
-   "title": "Yucca Fries",
-   "keywords": [
-    "yucca",
-    "fries"
-   ],
-   "answer": "Yucca Fries is on our Sides menu ($7).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-kids-chicken-tenders",
-   "title": "Kids Chicken Tenders",
-   "keywords": [
-    "kids",
-    "chicken",
-    "tenders"
-   ],
-   "answer": "Kids Chicken Tenders is on our Kids menu ($20).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-carrot-cake",
-   "title": "Carrot Cake",
-   "keywords": [
-    "carrot",
-    "cake"
-   ],
-   "answer": "Carrot Cake is on our Desserts menu ($10).",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-vodka",
-   "title": "Well Vodka",
-   "keywords": [
-    "well",
-    "vodka"
-   ],
-   "answer": "Well Vodka is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-gin",
-   "title": "Well Gin",
-   "keywords": [
-    "well",
-    "gin"
-   ],
-   "answer": "Well Gin is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-rum",
-   "title": "Well Rum",
-   "keywords": [
-    "well",
-    "rum"
-   ],
-   "answer": "Well Rum is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-tequila",
-   "title": "Well Tequila",
-   "keywords": [
-    "well",
-    "tequila"
-   ],
-   "answer": "Well Tequila is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-whiskey",
-   "title": "Well Whiskey",
-   "keywords": [
-    "well",
-    "whiskey"
-   ],
-   "answer": "Well Whiskey is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-well-scotch",
-   "title": "Well Scotch",
-   "keywords": [
-    "well",
-    "scotch"
-   ],
-   "answer": "Well Scotch is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-peach-schnapps",
-   "title": "Peach Schnapps",
-   "keywords": [
-    "peach",
-    "schnapps"
-   ],
-   "answer": "Peach Schnapps is on our Bar menu ($5). Happy hour price $4; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-hennessy",
-   "title": "Hennessy",
-   "keywords": [
-    "hennessy"
-   ],
-   "answer": "Hennessy is on our Bar menu ($10). Happy hour price $9; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-baileys",
-   "title": "Baileys",
-   "keywords": [
-    "baileys"
-   ],
-   "answer": "Baileys is on our Bar menu ($10). Happy hour price $9; happy-hour times coming soon. Options: Liquor Mixers: Coke, Diet Coke, Sprite, Ginger Ale, Tonic, Soda Water, Cranberry, Orange Juice, Pineapple.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-pineapple-upside-down",
-   "title": "Pineapple Upside Down",
-   "keywords": [
-    "pineapple",
-    "upside",
-    "down"
-   ],
-   "answer": "Pineapple Upside Down is on our Bar menu ($10). Happy hour price $9; happy-hour times coming soon.",
-   "video": "",
-   "captions": ""
-  },
-  {
-   "id": "item-btl-cabernet",
-   "title": "Btl Cabernet",
-   "keywords": [
-    "btl",
-    "cabernet"
-   ],
-   "answer": "Btl Cabernet is on our Bar menu ($30).",
+   "answer": "Broccoli is on our Sides menu ($7).",
    "video": "",
    "captions": ""
   },
@@ -560,6 +281,7 @@
    "id": "jerk",
    "title": "What is jerk?",
    "keywords": [
+    "what is jerk",
     "jerk",
     "jamaican",
     "allspice",
@@ -571,7 +293,7 @@
     "heat",
     "hot"
    ],
-   "answer": "Jerk is Jamaica’s famous way of seasoning and cooking: meat is marinated in a paste of allspice (pimento), Scotch bonnet pepper, scallion, thyme and garlic, then traditionally cooked low and smoky over pimento wood. On our menu you’ll find Jerk Chicken Dinner ($24), the Jerk Chicken Cesar Wrap ($15), Jerk Chicken Egg Rolls ($14), and Jerk as a wings sauce. You can also add Jerk Chicken (+$6) to the Scallion Crouton Salad.",
+   "answer": "Jerk is Jamaica’s famous way of seasoning and cooking: meat is marinated in a paste of allspice (pimento), Scotch bonnet pepper, scallion, thyme and garlic, then traditionally cooked low and smoky over pimento wood. On our menu you’ll find Jerk Chicken Soup ($12, Starters), plus Sweet Jerk, Red Pepper Jerk, Jerk Maple and House Red Pepper Dust among our sauces, and Jerk Chicken as a pizza meat topping.",
    "video": "",
    "captions": ""
   },
@@ -586,7 +308,7 @@
     "habanero",
     "scoville"
    ],
-   "answer": "The Scotch bonnet is the signature Caribbean pepper: very hot (in the same range as a habanero) with a fruity, almost sweet flavor. It isn’t listed as a separate item on our current menu.",
+   "answer": "The Scotch bonnet is the signature Caribbean pepper: very hot (in the same range as a habanero) with a fruity, almost sweet flavor. Scotch Bonnet Honey is one of our available sauces.",
    "video": "",
    "captions": ""
   },
@@ -601,7 +323,7 @@
     "platanos",
     "platano"
    ],
-   "answer": "Plantains are a Caribbean staple. Ripe ones are fried sweet and caramelized (maduros); green ones are smashed and twice-fried into crunchy tostones. Sweet Plantain is one of our sides ($7). Tostones aren’t on our current menu.",
+   "answer": "Plantains are a Caribbean staple. Ripe ones are fried sweet and caramelized (maduros); green ones are smashed and twice-fried into crunchy tostones. Plantains aren’t on our current menu.",
    "video": "",
    "captions": ""
   },
@@ -614,7 +336,7 @@
     "yucca",
     "cassava"
    ],
-   "answer": "Mofongo is a beloved Caribbean mash, classically fried green plantain pounded with garlic and pork cracklings. It isn’t on our current menu. We do have Yucca Fries as a side ($7).",
+   "answer": "Mofongo is a beloved Caribbean mash, classically fried green plantain pounded with garlic and pork cracklings. It isn’t on our current menu. Yuca is one of the vegetables in our Jerk Chicken Soup ($12).",
    "video": "",
    "captions": ""
   },
@@ -657,7 +379,7 @@
     "coconut",
     "kidney"
    ],
-   "answer": "Jamaican rice and peas is rice simmered with red kidney beans (the “peas”), coconut milk, thyme, scallion and allspice. Rice N Peas is one of our sides ($5). Yellow Rice is also a side ($5).",
+   "answer": "Jamaican rice and peas is rice simmered with red kidney beans (the “peas”), coconut milk, thyme, scallion and allspice. Rice and peas isn’t on our current menu.",
    "video": "",
    "captions": ""
   },
@@ -671,7 +393,7 @@
     "garlic sauce",
     "sour orange"
    ],
-   "answer": "Mojo criollo is a bright Caribbean marinade of citrus, garlic and herbs. Mojo Criollo Shrimp is one of our specials ($28).",
+   "answer": "Mojo criollo is a bright Caribbean marinade of citrus, garlic and herbs. Mojo Criollo Shrimp isn’t on our current menu.",
    "video": "",
    "captions": ""
   },
@@ -684,7 +406,7 @@
     "porchetta",
     "roast pork"
    ],
-   "answer": "Pernil is slow-roasted, garlicky pork shoulder, a centerpiece of Dominican and Puerto Rican celebrations. Porchetta Pernil is one of our specials ($30).",
+   "answer": "Pernil is slow-roasted, garlicky pork shoulder, a centerpiece of Dominican and Puerto Rican celebrations. Pernil isn’t on our current menu.",
    "video": "",
    "captions": ""
   },
@@ -747,7 +469,7 @@
     "stew",
     "soup dominican"
    ],
-   "answer": "Sancocho is the Dominican Republic’s hearty celebration stew of several meats with yuca, plantain, corn and other root vegetables. It isn’t on our current menu. We do have Clam Chowder, as a cup ($8) or a bowl ($11).",
+   "answer": "Sancocho is the Dominican Republic’s hearty celebration stew of several meats with yuca, plantain, corn and other root vegetables. It isn’t on our current menu. Our soup is Jerk Chicken Soup ($12), a slow-simmered broth with scallions, onions, carrots, yuca, cabbage, and potatoes.",
    "video": "",
    "captions": ""
   },
@@ -760,7 +482,7 @@
     "burger",
     "hamburger"
    ],
-   "answer": "A Dominican “chimi” (chimichurri burger) is a street-food favorite: a seasoned patty on soft bread with shredded cabbage, onion, tomato and a creamy sauce. It isn’t on our current menu. We do have a Steak Burger ($20).",
+   "answer": "A Dominican “chimi” (chimichurri burger) is a street-food favorite: a seasoned patty on soft bread with shredded cabbage, onion, tomato and a creamy sauce. It isn’t on our current menu. We do have a Hamburger ($20) and a Cheeseburger ($21), each a half-pound burger with caramelized onions on a brioche bun, served with fries.",
    "video": "",
    "captions": ""
   },
@@ -784,7 +506,7 @@
     "tamarind",
     "tamarindo"
    ],
-   "answer": "Tamarind is a tangy-sweet tropical pod used across the Caribbean. It isn’t listed on our current menu.",
+   "answer": "Tamarind is a tangy-sweet tropical pod used across the Caribbean. Tamarind Sauce is one of our available sauces.",
    "video": "",
    "captions": ""
   },
@@ -877,13 +599,13 @@
     "meatless",
     "halal"
    ],
-   "answer": "Items with no meat in the name include Brussels Sprouts, French Fries, Green Beans, Rice N Peas, Steamed Cabbage, Sweet Plantain, Yellow Rice, Yucca Fries, Cheese Sticks, Carrot Cake, Coffee, and the Scallion Crouton Salad ordered without a protein add-on. Clam Chowder and several other dishes contain seafood or meat. For gluten-free needs and any allergies, please call us at 508-801-5444 before you visit so we can talk through ingredients with you.",
+   "answer": "Meat-free choices on our menu include the Mixed Green Salad ($12), French Fries ($5), Baked Potato ($7), Broccoli ($7), and cheese pizza. For vegetarian, gluten-free needs and any allergies, please call us at 508-801-5444 before you visit so we can talk through ingredients with you.",
    "video": "",
    "captions": ""
   },
   {
    "id": "pizza",
-   "title": "Pizza & flat bread",
+   "title": "Pizza",
    "keywords": [
     "pizza",
     "pizzas",
@@ -893,7 +615,7 @@
     "pepperoni",
     "cheese pizza"
    ],
-   "answer": "Personal pizza and flat bread aren’t on our current menu. Please call 508-801-5444 if you’d like to ask about the oven.",
+   "answer": "Pizza is on our Wings & Pizza menu: 7\" $10, 14\" $18, Slices $5. Toppings $1 or $2: Cheese, Fresh Mozz, Scallion, Mushroom, Apple, Bell Pepper, Onion, Dill, Olive, Cherry Tomato, Cilantro. Meat toppings: Linguica, Pepperoni, Sausage, Jerk Chicken.",
    "video": "",
    "captions": ""
   },
@@ -913,7 +635,7 @@
     "shop",
     "gift"
    ],
-   "answer": "The Syren Harbour Hat is $40. Tees and hoodies are coming soon — take a look at the merch page and let us know what you’d like!",
+   "answer": "Our merch shop is opening soon, and pricing is coming soon. Take a look at the merch page and let us know what you’d like!",
    "video": "",
    "captions": "",
    "link": {
@@ -975,7 +697,7 @@
     "prices",
     "cost"
    ],
-   "answer": "We serve island-inspired plates, sandwiches, wraps and specials. Starters include empanadas, jerk chicken egg rolls, popcorn chicken and shrimp, tenders and wings. There’s clam chowder, a scallion crouton salad, a fried chicken sandwich, grilled chicken club, steak burger, and cesar wraps. Specials are Chicken Milanesa ($23), Jerk Chicken Dinner ($24), Mojo Criollo Shrimp ($28), Shrimp Milanesa ($28) and Porchetta Pernil ($30). Sides run $5 to $10. Scroll up to the Menu section for every item and price.",
+   "answer": "Our menu has starters, salads, sandwiches, wings & pizza, entrées and sides. Starters: Popcorn Shrimp ($15), Coconut Shrimp ($15), Chicken Bites ($14) and Jerk Chicken Soup ($12). Salads: Mixed Green Salad ($12) and Salmon Salad ($22). Sandwiches: Hamburger ($20), Cheeseburger ($21), Chicken Parm Sandwich ($22) and Po' Boy ($22). Wings & Pizza: Chicken Wings ($14), Chicken Bites ($14), Chicken Tenders ($20), and pizza (7\" $10, 14\" $18, slices $5). Entrées: Aji Dulce Shrimp ($25), Lobster Ravioli ($25) and Faroe Island Salmon ($32). Sides: French Fries ($5), Baked Potato ($7) and Broccoli ($7). Scroll up to the Menu section for every item and description.",
    "video": "",
    "captions": "",
    "link": {
@@ -996,7 +718,7 @@
     "flavors",
     "cuisine"
    ],
-   "answer": "Our kitchen draws on Caribbean and Latin flavors, including jerk chicken, mojo criollo shrimp, porchetta pernil and sweet plantain. Ask me about any of them!",
+   "answer": "Our kitchen draws on Caribbean and island flavors, including jerk chicken, Aji Dulce shrimp, Scotch bonnet honey and tamarind. Ask me about any of them!",
    "video": "",
    "captions": ""
   }
