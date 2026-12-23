@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Syren Harbour Bar & Restaurant","url":"https://platinum00001.github.io/syrenharbour.com/","telephone":"+1-508-801-5444","email":"Syren@SyrenHarbour.com","image":"https://platinum00001.github.io/syrenharbour.com/og-image.jpg","logo":"https://platinum00001.github.io/syrenharbour.com/img/logo.webp","servesCuisine":["Caribbean"],"hasMenu":"https://platinum00001.github.io/syrenharbour.com/#menu","sameAs":["https://www.facebook.com/1093874480482533"],"address":{"@type":"PostalAddress","streetAddress":"71 Water St","addressLocality":"Woods Hole","addressRegion":"MA","postalCode":"02543","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":41.524493,"longitude":-70.670357},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday"],"opens":"11:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday"],"opens":"16:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"11:00","closes":"20:00"}]}
+{"@context":"https://schema.org","@type":"Restaurant","name":"Syren Harbour Bar & Restaurant","url":"https://platinum00001.github.io/syrenharbour.com/","telephone":"+1-508-801-5444","email":"Syren@SyrenHarbour.com","image":"https://platinum00001.github.io/syrenharbour.com/og-image.jpg","logo":"https://platinum00001.github.io/syrenharbour.com/img/logo.webp","servesCuisine":["Caribbean"],"hasMenu":"https://platinum00001.github.io/syrenharbour.com/#menu","sameAs":["https://www.facebook.com/1093874480482533"],"address":{"@type":"PostalAddress","streetAddress":"71 Water St","addressLocality":"Woods Hole","addressRegion":"MA","postalCode":"02543","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":41.524493,"longitude":-70.670357},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:00"}]}
 </script>
 </head>
 <body>
@@ -165,8 +165,7 @@
    <p class="addr-note">On Water Street just past the Eel Pond bridge, a short walk from the Steamship Authority ferry terminal.</p>
    <h3 class="hrs-h">Hours</h3>
    <ul class="hours-list">
-    <li><span class="d">Wednesday–Friday</span><span>11am–2pm and 4–8pm</span></li>
-    <li><span class="d">Saturday–Sunday</span><span>11am–8pm</span></li>
+    <li><span class="d">Wednesday–Sunday</span><span>11am–8pm</span></li>
     <li><span class="d">Monday–Tuesday</span><span class="closed">Closed</span></li>
    </ul>
    <p class="hrs">We&rsquo;re opening soon. Call <a href="tel:+15088015444">508-801-5444</a> with questions.</p>
@@ -191,7 +190,7 @@
 
 <footer class="foot">
  <p>Syren Harbour Bar &amp; Restaurant &middot; 71 Water St &middot; Woods Hole, MA 02543</p>
- <p class="hours-line">Wednesday–Friday 11am–2pm and 4–8pm &middot; Saturday–Sunday 11am–8pm &middot; Closed Monday–Tuesday</p>
+ <p class="hours-line">Wednesday–Sunday 11am–8pm &middot; Closed Monday–Tuesday</p>
  <p><a href="tel:+15088015444">508-801-5444</a> &middot; <a href="mailto:Syren@SyrenHarbour.com">Syren@SyrenHarbour.com</a> &middot; <a href="https://www.facebook.com/1093874480482533" target="_blank" rel="noopener">Facebook</a></p>
 </footer>
 
@@ -203,5 +202,7 @@
 </defs></svg>
 <script src="js/site.js" defer></script>
 <script src="js/chat.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous" defer></script>
+<script src="js/auth.js" defer></script>
 </body>
 </html>
