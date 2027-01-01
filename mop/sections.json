@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "slug": "overview",
+    "title": "Overview & Location",
+    "active": true,
+    "summary": "Syren Harbour Bar & Restaurant, 71 Water St, Woods Hole, MA 02543. Phone: 508-801-5444. Published hours: Wednesday–Sunday 11am–8pm; closed Monday–Tuesday. Operations use SpotOn POS, the custom POS, and the syrenharbour.com website (GitHub Pages), with shared Supabase data for the custom POS and loyalty program.",
+    "sort_order": 10
+  },
+  {
+    "id": 2,
+    "slug": "kitchen-menu",
+    "title": "Kitchen Menu & Recipes",
+    "active": true,
+    "summary": "Active dishes, prices, stations, and prep specs from the custom POS, plus newly added SpotOn dishes. Ingredients and preparation steps are placeholders until the kitchen provides verified recipes; confirm ingredients and allergens with a manager before answering guest questions.",
+    "sort_order": 20
+  },
+  {
+    "id": 3,
+    "slug": "procedures",
+    "title": "Standard Operating Procedures",
+    "active": true,
+    "summary": "Opening, service, closing, POS, and discount procedures. This is an initial draft for management review. Managers can toggle active or change sort_order at any time.",
+    "sort_order": 30
+  },
+  {
+    "id": 4,
+    "slug": "staff",
+    "title": "Staff & Roles",
+    "active": true,
+    "summary": "Initial roster copied from SpotOn on January 1, 2027, including job positions. This is a snapshot, not automatic synchronization; managers should update it when the roster changes.",
+    "sort_order": 40
+  },
+  {
+    "id": 5,
+    "slug": "loyalty-merch",
+    "title": "Loyalty & Merch Program",
+    "active": true,
+    "summary": "Unified Supabase loyalty rewards for the website and custom POS: guests earn 1 point per $1, Free Coffee costs 100 points ($5), and $10 Off costs 250 points. Sign-up is planned by email or phone, with Google and Facebook options to collect guest information. SpotOn Loyalty is not currently enabled, so rewards at the SpotOn register must be applied manually by a manager. SpotOn points and discounts are not automatically synchronized. Merch plan: sell t-shirts and other merchandise through NinjaPOD (Ninja Transfers), either with a NinjaPOD Quick Store linked from the merch page or through Shopify; the online store is not yet live.",
+    "sort_order": 50
+  },
+  {
+    "id": 6,
+    "slug": "pos-systems",
+    "title": "POS & Systems",
+    "active": true,
+    "summary": "SpotOn POS screens: Food, [HH] Food, and [HH] Home; all three include Pizza and Beverages. Beverages on the main screens are non-alcoholic; bar and alcohol categories remain separate. Food routes to the Kitchen printer and non-alcoholic beverages route to the N/A Beverages printer. New items were configured with Sales Tax. SpotOn discounts: Employee Discount, Manager 100%, Manager Comp $, Manager Comp %, Military Discount, and Senior Discount.",
+    "sort_order": 60
+  }
+]

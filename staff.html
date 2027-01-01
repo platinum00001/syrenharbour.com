@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Portal | Syren Harbour Bar &amp; Restaurant, Woods Hole, MA</title>
+<meta name="description" content="Employee login for Syren Harbour Bar &amp; Restaurant staff.">
+<meta name="theme-color" content="#2a3848">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://syrenharbour.com/staff.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="staff.css">
+</head>
+<body>
+<header class="nav" id="top">
+ <a class="brand" href="index.html"><img src="img/logo-sm.webp" alt="" width="44" height="40"><span>Syren Harbour<small>Woods Hole, MA</small></span></a>
+ <input type="checkbox" id="nt" aria-label="Open menu"><label for="nt" class="burger" aria-hidden="true"><i></i><i></i><i></i></label>
+ <nav><a href="index.html#about">About</a><a href="index.html#food">Our Food</a><a href="index.html#gallery">Gallery</a><a href="index.html#menu">Menu</a><a href="index.html#pizza">Pizza &amp; Catering</a><a href="index.html#neighborhood">Woods Hole</a><a href="merch.html">Merch</a><a href="index.html#contact" class="cta">Contact</a><a href="staff.html" class="employee-nav-link">Employee Login</a></nav>
+</header>
+
+<main>
+<section class="dark staff-hero">
+ <div class="wrap center">
+  <p class="staff-eyebrow">Syren Harbour Team</p>
+  <h1>Employee Portal</h1>
+  <div class="divider light"><span></span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#anchor"/></svg><span></span></div>
+  <p>Your staff discount card and the Syren Harbour Master Operating Plan.</p>
+ </div>
+</section>
+
+<section class="cream pat staff-main">
+ <div class="wrap">
+  <div id="staff-login" class="staff-login">
+   <h2>Employee Login</h2>
+   <p>Enter the employee password to continue.</p>
+   <form id="staff-login-form">
+    <label for="employee-password">Employee password</label>
+    <input id="employee-password" name="password" type="password" autocomplete="current-password" required>
+    <p id="staff-login-error" class="staff-error" role="alert" aria-live="assertive"></p>
+    <button id="staff-login-submit" class="btn" type="submit">Log In</button>
+   </form>
+   <noscript><p>JavaScript is required to use the employee portal.</p></noscript>
+  </div>
+
+  <div id="staff-portal" hidden>
+   <div class="staff-toolbar">
+    <h2>Welcome to your shift</h2>
+    <button id="staff-logout" class="staff-outline" type="button">Log Out</button>
+   </div>
+
+   <article class="staff-discount dark" aria-labelledby="discount-title">
+    <div class="staff-discount-top">
+     <img src="img/logo-sm.webp" alt="" width="54" height="54">
+     <div><p class="staff-discount-label">Syren Harbour Bar &amp; Restaurant</p><h2 id="discount-title"></h2></div>
+     <span id="discount-status" class="staff-status"></span>
+    </div>
+    <dl class="staff-discount-details">
+     <div><dt>Location</dt><dd id="discount-location"></dd></div>
+     <div><dt>POS Discount</dt><dd id="discount-pos"></dd></div>
+    </dl>
+    <p class="staff-discount-note">Present this card before payment. Staff must verify that you are an active employee. For current Syren Harbour employees only.</p>
+   </article>
+
+   <h2 class="staff-mop-title" id="mop-title">Master Operating Plan</h2>
+   <div class="staff-tabs" role="tablist" aria-labelledby="mop-title">
+    <button type="button" role="tab" id="tab-overview" data-tab="overview" aria-controls="panel-overview" aria-selected="true">Overview</button>
+    <button type="button" role="tab" id="tab-kitchen" data-tab="kitchen" aria-controls="panel-kitchen" aria-selected="false" tabindex="-1">Kitchen Menu &amp; Recipes</button>
+    <button type="button" role="tab" id="tab-procedures" data-tab="procedures" aria-controls="panel-procedures" aria-selected="false" tabindex="-1">Procedures</button>
+    <button type="button" role="tab" id="tab-staff" data-tab="staff" aria-controls="panel-staff" aria-selected="false" tabindex="-1">Staff Roster</button>
+   </div>
+
+   <div id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+    <div class="staff-filters">
+     <div><label for="overview-filter">Show</label><select id="overview-filter"><option value="active">Active</option><option value="all">All</option></select></div>
+    </div>
+    <div id="overview-list" class="staff-grid"></div>
+   </div>
+   <div id="panel-kitchen" role="tabpanel" aria-labelledby="tab-kitchen" tabindex="0" hidden>
+    <div class="staff-filters">
+     <div class="staff-search"><label for="recipe-search">Search dishes</label><input id="recipe-search" type="search" placeholder="Search name, category, station, or ingredients"></div>
+     <div><label for="recipe-category">Category</label><select id="recipe-category"><option value="">All categories</option></select></div>
+     <div><label for="recipe-filter">Show</label><select id="recipe-filter"><option value="active">Active</option><option value="all">All</option></select></div>
+    </div>
+    <p id="recipe-count" class="staff-count" aria-live="polite"></p>
+    <div id="recipe-list" class="staff-list"></div>
+   </div>
+   <div id="panel-procedures" role="tabpanel" aria-labelledby="tab-procedures" tabindex="0" hidden>
+    <div class="staff-filters">
+     <div><label for="procedure-filter">Show</label><select id="procedure-filter"><option value="active">Active</option><option value="all">All</option></select></div>
+    </div>
+    <div id="procedure-list" class="staff-list"></div>
+   </div>
+   <div id="panel-staff" role="tabpanel" aria-labelledby="tab-staff" tabindex="0" hidden>
+    <div class="staff-filters">
+     <p class="staff-search">Roster synced from SpotOn. This is the most recently imported roster; ask a manager to correct any differences.</p>
+     <div><label for="staff-filter">Show</label><select id="staff-filter"><option value="active">Active</option><option value="all">All</option></select></div>
+    </div>
+    <div class="staff-table-wrap"><table class="staff-table">
+     <thead><tr><th scope="col">Name</th><th scope="col">Job position</th><th scope="col">Dashboard role</th><th scope="col">Department</th><th scope="col">Status</th></tr></thead>
+     <tbody id="staff-list"></tbody>
+    </table></div>
+    <p id="staff-empty" hidden>No staff to display.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <p>Syren Harbour Bar &amp; Restaurant &middot; 71 Water St &middot; Woods Hole, MA 02543</p>
+ <p><a href="tel:+15088015444">508-801-5444</a> &middot; <a href="mailto:Syren@SyrenHarbour.com">Syren@SyrenHarbour.com</a> &middot; SyrenHarbour.com</p>
+ <p class="employee-footer"><a class="employee-login-link" href="staff.html" aria-current="page">Employee Login</a></p>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="anchor" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="13" r="7"/><path d="M50 20V89"/><path d="M33 31H67"/><path d="M16 60Q20 87 50 90Q80 87 84 60"/><path d="M10 66L16 58L24 64"/><path d="M90 66L84 58L76 64"/></g></symbol>
+</defs></svg>
+<script src="js/site.js" defer></script>
+<script src="js/chat.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous" defer></script>
+<script src="js/auth.js" defer></script>
+<script src="js/staff.js" defer></script>
+</body>
+</html>

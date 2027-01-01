@@ -362,3 +362,11 @@ section,footer{scroll-margin-bottom:88px}
 
 /* auth popover: keep text clear of the close button */
 .auth-pop p{padding-right:26px}
+
+/* Employee login link in shared footer */
+footer.foot .employee-footer{margin-top:14px}
+footer.foot a.employee-login-link{display:inline-block;border:1px solid var(--sand);border-radius:30px;padding:7px 18px;color:var(--cream);font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+footer.foot a.employee-login-link:hover{background:rgba(201,185,148,.15)}
+/* The wide desktop header is full; the footer button remains available at every size. */
+@media (min-width:1250px){.nav nav a.employee-nav-link{display:none}}
+#nt:checked~nav{max-height:650px}

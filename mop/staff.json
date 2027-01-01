@@ -1,0 +1,42 @@
+[
+  {
+    "full_name": "James Sweet",
+    "role": "Full Access",
+    "dashboard_role": "Owner",
+    "department": "Management",
+    "sort_order": 10,
+    "active": true
+  },
+  {
+    "full_name": "Adrian Gardener",
+    "role": "Full Access",
+    "dashboard_role": "Owner / Manager",
+    "department": "Management",
+    "sort_order": 20,
+    "active": true
+  },
+  {
+    "full_name": "Fabiola Paulino",
+    "role": "Manager",
+    "dashboard_role": null,
+    "department": "Management",
+    "sort_order": 30,
+    "active": true
+  },
+  {
+    "full_name": "Garrett Oldfield",
+    "role": "Dishwasher, Server",
+    "dashboard_role": "Manager",
+    "department": "FOH / BOH",
+    "sort_order": 40,
+    "active": true
+  },
+  {
+    "full_name": "Tanya Thompson",
+    "role": "Kitchen",
+    "dashboard_role": "Employee",
+    "department": "Kitchen",
+    "sort_order": 50,
+    "active": true
+  }
+]
