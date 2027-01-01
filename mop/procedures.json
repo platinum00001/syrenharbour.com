@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "section_slug": "procedures",
+    "title": "Opening Checklist (FOH & Kitchen)",
+    "category": "Opening",
+    "sort_order": 10,
+    "active": true,
+    "steps": [
+      "Manager opens the restaurant, confirms the day's staffing, and unlocks the building.",
+      "Confirm the SpotOn terminals and the Kitchen and N/A Beverages printers are powered on, connected, and stocked with paper.",
+      "Kitchen: check refrigerator and freezer temperatures, delivery condition, and food labels; report anything outside safe limits to the manager.",
+      "Kitchen: prepare opening stations and communicate unavailable dishes to front-of-house staff.",
+      "Front of house: clean and set the dining area, restrooms, and service stations.",
+      "Manager verifies the cash drawer starting amount and briefs the team on specials, unavailable items, and guest needs.",
+      "Manager to confirm: approved opening times, temperature limits, and assigned responsibilities."
+    ]
+  },
+  {
+    "id": 2,
+    "section_slug": "procedures",
+    "title": "SpotOn POS Order & Kitchen Routing",
+    "category": "POS",
+    "sort_order": 20,
+    "active": true,
+    "steps": [
+      "Open a new or existing check in SpotOn for the guest or table.",
+      "Use the Food screen for regular orders, or [HH] Food or [HH] Home for happy hour service. Pizza and Beverages are available on all three main screens.",
+      "Select the dish, required sizes, and modifiers, and record any allergy or dietary request clearly on the ticket.",
+      "Send the order and confirm food items printed on the Kitchen printer and non-alcoholic beverages printed on the N/A Beverages printer.",
+      "If a ticket does not print, notify the kitchen or beverage station directly before resending, to avoid preparing a duplicate.",
+      "Confirm Sales Tax appears on the check as configured. Ask a manager before voiding items or changing prices.",
+      "Run completed food to the correct guest and close the check after payment."
+    ]
+  },
+  {
+    "id": 3,
+    "section_slug": "procedures",
+    "title": "Employee Discount Card Redemption",
+    "category": "Discounts",
+    "sort_order": 30,
+    "active": true,
+    "steps": [
+      "Ask the employee to sign in to the Employee Portal on syrenharbour.com and show the Syren Harbour Staff Discount Card.",
+      "Verify the person's identity and confirm they are active on the staff roster. The card alone does not identify an individual employee.",
+      "Ring up the employee's items in SpotOn and review the check.",
+      "Apply the existing Employee Discount in SpotOn POS before taking payment, following any approval rules set by management.",
+      "Confirm the discount is reflected on the check and complete payment. Do not manually change item prices.",
+      "Refer any questions, including discount eligibility and limits, to a manager. Do not share the employee password outside the current staff."
+    ]
+  },
+  {
+    "id": 4,
+    "section_slug": "procedures",
+    "title": "Guest Loyalty Sign-Up & Rewards Lookup",
+    "category": "Guest Service",
+    "sort_order": 40,
+    "active": true,
+    "steps": [
+      "Invite interested guests to visit syrenharbour.com and open Rewards to sign up or look up their points.",
+      "Explain that guests earn 1 point per $1. Available rewards are Free Coffee for 100 points and $10 Off for 250 points.",
+      "Let the guest enter their own information and choose whether to receive email or text offers.",
+      "Guest should sign in to Rewards themselves to view their points; do not look up or disclose another guest's information.",
+      "For redemption, confirm the guest has enough points and ask a manager to apply the reward. SpotOn Loyalty is not enabled, and the employee portal does not deduct loyalty points.",
+      "Ensure the redeemed points are recorded in the loyalty system so the same reward cannot be redeemed twice."
+    ]
+  },
+  {
+    "id": 5,
+    "section_slug": "procedures",
+    "title": "Closing & Cash-Out Checklist",
+    "category": "Closing",
+    "sort_order": 50,
+    "active": true,
+    "steps": [
+      "Confirm all open SpotOn checks are closed and all payments are recorded.",
+      "Run the SpotOn end-of-day or sales report and reconcile cash, card payments, discounts, and tips.",
+      "Count the cash drawer using the manager-approved process, secure the cash, and report discrepancies to the manager.",
+      "Kitchen: label, date, and store remaining food safely, and discard food that cannot be kept.",
+      "Clean and sanitize kitchen stations, equipment, dining areas, and restrooms. Take out trash as directed.",
+      "Turn off equipment designated for shutdown, complete closing notes for the opening team, and lock the building.",
+      "Manager to confirm: cash-handling rules, deposit procedure, and final lock-up responsibilities."
+    ]
+  }
+]
