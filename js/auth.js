@@ -14,6 +14,8 @@
       auth: { flowType: 'pkce', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: 'syrenHarbour.auth' }
     });
   } catch (e) { return; }
+  // Share one client so OAuth and email callbacks are exchanged only once.
+  window.syrenHarbourAuth = { client: sb, url: SUPABASE_URL, key: SUPABASE_KEY };
 
   var SVG_NS = 'http://www.w3.org/2000/svg';
   function googleIcon() {

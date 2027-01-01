@@ -1,0 +1,102 @@
+/* Syren Harbour Rewards — uses the main site's palette, fonts, and controls. */
+[hidden]{display:none!important}
+.rw-hero h1{color:var(--cream);margin-bottom:4px}
+.rw-hero .lead{margin-bottom:28px}
+.rw-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.center-actions{justify-content:center}
+.rw-heading{margin-bottom:36px}
+.rw-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.rw-step{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border:1px solid var(--sand);border-radius:50%;font-family:'Cormorant Garamond',serif;font-size:25px;color:var(--teal);margin-bottom:16px}
+.rw-steps h3,.rw-reward h3,.rw-panel h3{font-size:29px;color:var(--slate)}
+.rw-steps p{color:#4a5a69;margin-bottom:0}
+.rw-rewards{display:flex;justify-content:center;flex-wrap:wrap;gap:28px}
+.rw-reward{flex:0 1 360px;background:#fff;border:1px solid rgba(79,143,138,.3);border-radius:16px;padding:30px 26px;text-align:center;box-shadow:0 10px 30px rgba(42,56,72,.07)}
+.rw-rewards>.center{width:100%}
+.rw-reward p{color:#4a5a69;margin:10px 0 0}
+.rw-reward .rw-cost{font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin:0 0 12px;font-weight:600}
+.rw-join-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:56px;align-items:start}
+.rw-aside{position:sticky;top:110px;padding-top:16px}
+.rw-aside .divider{margin-left:0;width:160px}
+.rw-aside p{color:#4a5a69}
+.rw-aside .eyebrow{color:var(--teal)}
+.rw-help{margin-top:30px!important}
+.rw-panel{background:#fff;border:1px solid rgba(79,143,138,.3);border-radius:16px;padding:34px;box-shadow:0 10px 30px rgba(42,56,72,.07);min-width:0}
+.rw-panel h2{font-size:36px;margin-bottom:14px;outline:none}
+.rw-social{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rw-choice{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;border:1.5px solid rgba(79,143,138,.5);background:var(--cream);color:var(--ink);border-radius:40px;padding:13px 18px;cursor:pointer;transition:.2s}
+.rw-choice:hover{background:#e8f0ee;border-color:var(--teal)}
+.rw-magic{margin-top:12px;border:1px solid rgba(79,143,138,.25);border-radius:12px;padding:12px 16px}
+.rw-magic summary{cursor:pointer;text-align:center;font-family:Montserrat,sans-serif;font-size:13px;font-weight:600;color:var(--slate)}
+.rw-magic form{margin-top:16px}
+.rw-magic label,.rw-field>label,.rw-fieldset legend{display:block;font-size:14px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.rw-inline{display:flex;gap:10px}
+.rw-inline input{flex:1}
+.rw-or{display:flex;align-items:center;gap:14px;margin:26px 0;color:#6f7d89;font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-family:Montserrat,sans-serif}
+.rw-or:before,.rw-or:after{content:"";height:1px;background:rgba(201,185,148,.7);flex:1}
+.rw-tabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(79,143,138,.3);margin-bottom:24px}
+.rw-tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 8px;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:#6f7d89;cursor:pointer}
+.rw-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--teal)}
+.rw-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.rw-field{min-width:0;margin-bottom:0}
+#rw-check-form .rw-field,#rw-code-form .rw-field,.rw-field:has(#rw-referral){margin-bottom:16px}
+.rw-panel input:not([type=checkbox]),.rw-panel select{width:100%;min-width:0;border:1px solid rgba(79,143,138,.45);border-radius:10px;padding:12px 13px;font:16px Lato,system-ui,sans-serif;color:var(--ink);background:#fff}
+.rw-panel input[readonly]{background:#f3f0e8;color:#4a5a69}
+.rw-panel input:focus,.rw-panel select:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.rw-optional{font-weight:400;font-size:13px;color:#6f7d89}
+.rw-fieldset{border:0;padding:0;margin:22px 0;min-width:0}
+.rw-fieldset .rw-fields{margin:10px 0 0}
+.rw-interests{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+.rw-interests label{position:relative;cursor:pointer}
+.rw-interests input{position:absolute;opacity:0;width:1px;height:1px}
+.rw-interests span{display:inline-block;border:1px solid rgba(79,143,138,.45);border-radius:24px;padding:7px 13px;font-size:14px;background:var(--cream)}
+.rw-interests input:checked+span{background:var(--teal);border-color:var(--teal);color:#fff}
+.rw-interests input:focus-visible+span{outline:2px solid var(--ink);outline-offset:2px}
+.rw-consent{border-top:1px solid rgba(201,185,148,.7);padding-top:18px;font-size:14px}
+.rw-consent label{display:flex;align-items:flex-start;gap:10px;line-height:1.5;margin:10px 0;cursor:pointer}
+.rw-consent input{accent-color:var(--teal);width:18px;height:18px;flex:none;margin:2px 0 0}
+.rw-note{font-size:13px;line-height:1.55;color:#6f7d89;margin:8px 0 16px}
+.rw-submit{width:100%;margin-top:8px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.rw-textbtn{border:0;background:none;padding:8px 0;color:#3f7a75;font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rw-message{padding:13px 16px;border:1px solid rgba(79,143,138,.4);background:#eef4f3;border-radius:10px;margin-bottom:20px;font-size:15px;line-height:1.5}
+.rw-message.error{background:#fff4ee;border-color:#d7a58e;color:#793d2b}
+.rw-panel .rw-code{font-size:26px;letter-spacing:.3em;text-align:center}
+.rw-verify-actions{display:flex;justify-content:space-between;gap:16px;margin-top:22px}
+.rw-account-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;border-bottom:1px solid rgba(201,185,148,.7);padding-bottom:14px;margin-bottom:24px;font-size:14px}
+.rw-account-head p{margin:0;overflow-wrap:anywhere}
+.rw-balances{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 30px}
+.rw-balances div{background:var(--slate);color:var(--cream);border-radius:14px;padding:24px 12px;text-align:center}
+.rw-balances strong{display:block;font-family:'Cormorant Garamond',serif;font-size:54px;line-height:1.1}
+.rw-balances span{font-family:Montserrat,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--sea)}
+.rw-progress{padding:16px 0;border-bottom:1px solid rgba(201,185,148,.5)}
+.rw-progress-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-size:15px}
+.rw-progress-top span{color:#6f7d89}
+.rw-progress.unlocked .rw-progress-top span{color:#3f7a75;font-weight:700}
+.rw-progress progress{width:100%;height:9px;accent-color:var(--teal);border:0;border-radius:10px;overflow:hidden}
+.rw-progress progress::-webkit-progress-bar{background:#eeeade;border-radius:10px}
+.rw-progress progress::-webkit-progress-value{background:var(--teal);border-radius:10px}
+.rw-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.rw-panel a:focus-visible,.rw-panel button:focus-visible,.rw-panel summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+#rw-cancel-edit{display:block;margin:14px auto 0}
+
+/* Fit the additional Rewards link into the shared navigation. */
+@media(min-width:1250px){
+ .nav nav{gap:10px}
+ .nav nav a{font-size:11px;letter-spacing:.06em}
+}
+@media(max-width:900px){
+ .rw-steps{grid-template-columns:1fr}
+ .rw-join-grid{grid-template-columns:1fr;gap:32px}
+ .rw-aside{position:static;text-align:center;padding:0}
+ .rw-aside .divider{margin-left:auto;margin-right:auto}
+ .rw-reward{flex-basis:100%}
+}
+@media(max-width:540px){
+ .rw-hero{padding:56px 0 50px}
+ .rw-panel{padding:22px 16px}
+ .rw-fields,.rw-social{grid-template-columns:1fr}
+ .rw-inline{flex-direction:column}
+ .rw-tabs button{font-size:22px}
+ .rw-actions .rw-choice{flex:1 1 100%}
+ .rw-or{font-size:11px}
+}
