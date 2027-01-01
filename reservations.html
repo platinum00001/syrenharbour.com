@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservations | Syren Harbour Bar &amp; Restaurant, Woods Hole, MA</title>
+<meta name="description" content="Request a table at Syren Harbour Bar &amp; Restaurant, 71 Water St, Woods Hole, Massachusetts, or check an existing reservation.">
+<link rel="canonical" href="https://platinum00001.github.io/syrenharbour.com/reservations.html">
+<meta name="theme-color" content="#2a3848">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Syren Harbour Bar &amp; Restaurant">
+<meta property="og:title" content="Reservations | Syren Harbour Bar &amp; Restaurant, Woods Hole, MA">
+<meta property="og:description" content="Request a table at Syren Harbour Bar &amp; Restaurant, 71 Water St, Woods Hole, Massachusetts, or check an existing reservation.">
+<meta property="og:url" content="https://platinum00001.github.io/syrenharbour.com/reservations.html">
+<meta property="og:image" content="https://healthandwellnessmaps.com/syrenharbour/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reservations.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="nav" id="top">
+ <a class="brand" href="index.html"><img src="img/logo-sm.webp" alt="" width="44" height="40"><span>Syren Harbour<small>Woods Hole, MA</small></span></a>
+ <input type="checkbox" id="nt" aria-label="Open menu"><label for="nt" class="burger" aria-hidden="true"><i></i><i></i><i></i></label>
+ <nav><a href="index.html#about">About</a><a href="index.html#food">Our Food</a><a href="index.html#gallery">Gallery</a><a href="index.html#menu">Menu</a><a href="index.html#pizza">Pizza &amp; Catering</a><a href="index.html#neighborhood">Woods Hole</a><a href="reservations.html" class="current" aria-current="page">Reservations</a><a href="merch.html">Merch</a><a href="index.html#contact" class="cta">Contact</a></nav>
+</header>
+
+<main>
+<section class="dark res-hero">
+ <div class="wrap center">
+  <p class="eyebrow light">Syren Harbour &middot; Woods Hole</p>
+  <h1>Join us at our table</h1>
+  <p class="lead">Request a table for island flavors by the harbour, or check on a reservation you already made.</p>
+ </div>
+</section>
+
+<section class="res-section pat">
+ <div class="wrap">
+  <div class="res-content" id="reservation-content">
+   <div class="res-tabs" role="tablist" aria-label="Reservations">
+    <button class="res-tab" type="button" role="tab" id="tab-book" aria-controls="panel-book" aria-selected="true" data-tab="book">Reserve a Table</button>
+    <button class="res-tab" type="button" role="tab" id="tab-lookup" aria-controls="panel-lookup" aria-selected="false" tabindex="-1" data-tab="lookup">Check My Reservation</button>
+    <button class="res-tab res-staff-tab" type="button" role="tab" id="tab-staff" aria-controls="panel-staff" aria-selected="false" tabindex="-1" data-tab="staff">Staff View</button>
+   </div>
+
+   <noscript><p class="res-message">Please enable JavaScript to use online reservations, or call <a href="tel:+15088015444">508-801-5444</a>.</p></noscript>
+
+   <div class="res-panel" id="panel-book" role="tabpanel" aria-labelledby="tab-book" data-panel="book">
+    <div id="booking-content">
+    <form id="booking-form">
+     <h2>Reserve a table</h2>
+     <p class="res-intro">Send us your request and our team will confirm your table. For immediate assistance, call <a href="tel:+15088015444">508-801-5444</a>.</p>
+     <div class="res-message" id="booking-message" role="alert" hidden></div>
+     <div class="res-grid">
+      <div class="res-field"><label for="res-name">Name *</label><input id="res-name" name="name" autocomplete="name" maxlength="120" required></div>
+      <div class="res-field"><label for="res-phone">Phone *</label><input id="res-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="(508) 555-0123" required></div>
+      <div class="res-field"><label for="res-email">Email <span>(optional)</span></label><input id="res-email" name="email" type="email" autocomplete="email" maxlength="254"></div>
+      <div class="res-field"><label for="res-party">Party size *</label><select id="res-party" name="party_size" required aria-describedby="party-note"></select>
+       <p class="res-hint" id="party-note">Up to 20 guests online. For groups larger than 20, or groups of 12 or more who prefer to speak with us, call <a href="tel:+15088015444">508-801-5444</a>.</p></div>
+      <div class="res-field"><label for="res-date">Date *</label><input id="res-date" name="date" type="date" required aria-describedby="date-note"><p class="res-hint" id="date-note"></p></div>
+      <div class="res-field"><label for="res-time">Time *</label><select id="res-time" name="time" required></select></div>
+      <div class="res-field"><label for="res-seating">Seating preference</label><select id="res-seating" name="seating">
+       <option>No Preference</option><option>Indoor Dining</option><option>Harbor Patio</option><option>Bar</option>
+      </select></div>
+      <div class="res-field"><label for="res-occasion">Occasion</label><select id="res-occasion" name="occasion">
+       <option>None</option><option>Birthday</option><option>Anniversary</option><option>Date Night</option><option>Business</option><option>Group Celebration</option>
+      </select></div>
+      <div class="res-field full"><label for="res-requests">Special requests / dietary notes <span>(optional)</span></label><textarea id="res-requests" name="requests" rows="3" maxlength="1000" placeholder="Allergies, dietary needs, accessibility requests, or anything else we should know"></textarea></div>
+     </div>
+     <fieldset class="res-consents">
+      <legend class="res-hint">Optional</legend>
+      <label class="res-check"><input type="checkbox" id="res-loyalty" name="loyalty"><span>Join Syren Harbour Rewards and earn 1 point per dollar (requires a 10-digit US phone number).</span></label>
+      <label class="res-check"><input type="checkbox" id="res-marketing" name="marketing"><span>Send me deals and news from Syren Harbour by email and SMS.</span></label>
+     </fieldset>
+     <button class="btn res-submit" type="submit" id="booking-submit">Request Reservation</button>
+    </form>
+    </div>
+
+    <div id="confirmation" hidden>
+     <h2 id="confirmation-title" tabindex="-1">We received your request</h2>
+     <p class="res-intro">Save your confirmation code. Your reservation is pending until our team confirms it. To make changes or cancel, call <a href="tel:+15088015444">508-801-5444</a>.</p>
+     <div class="res-result" id="confirmation-summary"></div>
+     <div class="btns left"><button class="btn" type="button" id="confirmation-check">Check My Reservation</button><button class="btn res-outline" type="button" id="new-booking">Make Another Reservation</button></div>
+    </div>
+   </div>
+
+   <div class="res-panel" id="panel-lookup" role="tabpanel" aria-labelledby="tab-lookup" data-panel="lookup" hidden>
+    <h2>Check my reservation</h2>
+    <p class="res-intro">Enter your confirmation code and the phone number you used to make the reservation.</p>
+    <div class="res-message" id="lookup-message" role="alert" hidden></div>
+    <form id="lookup-form">
+     <div class="res-grid">
+      <div class="res-field"><label for="lookup-code">Confirmation code</label><input id="lookup-code" autocomplete="off" autocapitalize="characters" placeholder="SH-XXXXXX" maxlength="9" required></div>
+      <div class="res-field"><label for="lookup-phone">Phone</label><input id="lookup-phone" type="tel" autocomplete="tel" maxlength="40" required></div>
+     </div>
+     <div class="btns left"><button class="btn" type="submit" id="lookup-submit">Check Status</button></div>
+    </form>
+    <div class="res-result" id="lookup-result" aria-live="polite"></div>
+   </div>
+
+   <div class="res-panel" id="panel-staff" role="tabpanel" aria-labelledby="tab-staff" data-panel="staff" hidden>
+    <h2>Staff reservations</h2>
+    <form id="staff-login-form">
+     <p class="res-intro">For Syren Harbour employees only.</p>
+     <div class="res-message" id="staff-login-message" role="alert" hidden></div>
+     <div class="res-field"><label for="staff-password">Employee password</label><input id="staff-password" type="password" autocomplete="current-password" required></div>
+     <div class="btns left"><button class="btn" type="submit" id="staff-login-submit">Unlock Staff View</button></div>
+    </form>
+    <div id="staff-dashboard" hidden>
+     <div class="btns left" style="justify-content:flex-end;margin-top:0">
+      <button class="res-small" type="button" id="staff-refresh">Refresh</button>
+      <button class="res-small" type="button" id="staff-lock">Lock Staff View</button>
+     </div>
+     <div class="res-staff-toolbar">
+      <div class="res-field"><label for="staff-range">Dates</label><select id="staff-range">
+       <option value="upcoming">Upcoming (including today)</option><option value="today">Today</option><option value="recent">Previous 30 days</option><option value="all">All upcoming and recent</option>
+      </select></div>
+      <div class="res-field"><label for="staff-filter-status">Status</label><select id="staff-filter-status">
+       <option value="">All statuses</option><option value="pending">Pending</option><option value="confirmed">Confirmed</option><option value="seated">Seated</option><option value="completed">Completed</option><option value="canceled">Canceled</option><option value="no_show">No Show</option>
+      </select></div>
+      <div class="res-field"><label for="staff-search">Search</label><input id="staff-search" type="search" placeholder="Name, phone, or code"></div>
+     </div>
+     <div class="res-message" id="staff-message" role="status" aria-live="polite" hidden></div>
+     <div class="res-staff-listhead"><span id="staff-count" aria-live="polite"></span></div>
+     <div id="staff-list"></div>
+    </div>
+   </div>
+
+   <p class="res-contact">71 Water St, Woods Hole, MA &middot; <a href="tel:+15088015444">508-801-5444</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <p>Syren Harbour Bar &amp; Restaurant &middot; 71 Water St &middot; Woods Hole, MA 02543</p>
+ <p class="hours-line">Wednesday–Sunday 11am–8pm &middot; Closed Monday–Tuesday</p>
+ <p><a href="tel:+15088015444">508-801-5444</a> &middot; <a href="mailto:Syren@SyrenHarbour.com">Syren@SyrenHarbour.com</a> &middot; <a href="https://www.facebook.com/1093874480482533" target="_blank" rel="noopener">Facebook</a></p>
+ <p><a href="reservations.html">Reservations</a></p>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="anchor" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="13" r="7"/><path d="M50 20V89"/><path d="M33 31H67"/><path d="M16 60Q20 87 50 90Q80 87 84 60"/><path d="M10 66L16 58L24 64"/><path d="M90 66L84 58L76 64"/></g></symbol>
+</defs></svg>
+<script src="js/site.js" defer></script>
+<script src="js/reservations.js" defer></script>
+<script src="js/chat.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js" integrity="sha384-xPlYsSCG/gQjLwknZeAPdZpraBh7KIZ+GVbdBo3yzz8sCINvO7Kj215CUGYANena" crossorigin="anonymous" defer></script>
+<script src="js/auth.js" defer></script>
+</body>
+</html>
