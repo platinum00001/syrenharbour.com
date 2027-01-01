@@ -362,3 +362,22 @@ section,footer{scroll-margin-bottom:88px}
 
 /* auth popover: keep text clear of the close button */
 .auth-pop p{padding-right:26px}
+
+/* rewards navigation: allow room for the additional menu item */
+@media (min-width:1250px) and (max-width:1379px){
+ .nav nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--navy);max-height:0;overflow:hidden;transition:max-height .3s}
+ .nav nav a{padding:15px;width:100%;text-align:center;border-top:1px solid rgba(255,255,255,.07)}
+ .nav nav a.cta{border-radius:0;border-left:0;border-right:0;border-bottom:0}
+ .burger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px;order:3}
+ .burger i{width:24px;height:2px;background:var(--cream);display:block}
+ #nt:checked~nav{max-height:80vh;overflow-y:auto}
+ .auth{order:2;margin-left:auto;margin-right:10px}
+ .auth-long{display:none}
+ .auth-short{display:inline}
+ .auth-btn{padding:7px 12px}
+ .auth-pop{position:fixed;right:14px;top:64px}
+}
+.nav #nt:checked~nav{max-height:80vh;overflow-y:auto}
+@media (min-width:1380px){
+ .nav #nt:checked~nav{max-height:none;overflow:visible}
+}
